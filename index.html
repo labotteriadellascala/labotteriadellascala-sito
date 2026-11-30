@@ -457,56 +457,6 @@ footer{border-top:1px solid var(--line-soft);padding:40px 0;background:var(--pap
   </div>
 </section>
 
-<!-- 1a. OPEN DAY 28-29 novembre 2026 — si nasconde da solo dopo domenica 29/11 ore 19:00.
-     Dopo l'evento si può cancellare tutto il blocco (style + section + script). -->
-<style>
-.oday{padding:28px 0 8px}
-.oday-card{background:var(--gold);color:var(--plaster);border-radius:var(--r-card);padding:26px 22px;
-  display:grid;gap:18px;box-shadow:0 18px 40px -26px rgba(70,30,35,.7)}
-.oday-card .label{color:#f3d9dc;display:block;margin-bottom:8px}
-.oday-title{font-size:clamp(26px,6vw,42px);line-height:1.08;font-weight:600;letter-spacing:-.02em;margin:0 0 8px}
-.oday-text{font-size:15.5px;line-height:1.55;margin:0;color:#f7eceb;max-width:52ch}
-.oday-info{list-style:none;margin:0;padding:0;display:grid;gap:6px;font-size:15px}
-.oday-info strong{font-weight:600}
-.oday-cta{display:flex;flex-wrap:wrap;gap:10px}
-.oday-cta .btn-oday{background:var(--plaster);color:var(--gold);font-weight:600}
-.oday-cta .btn-oday:hover{background:#fff}
-.oday-cta .btn-oday-line{border:1px solid rgba(250,247,240,.55);color:var(--plaster);background:transparent}
-.oday-cta .btn-oday-line:hover{border-color:var(--plaster);background:rgba(250,247,240,.08)}
-@media(min-width:861px){
-  .oday-card{grid-template-columns:1.4fr 1fr;align-items:center;padding:34px 40px;gap:28px}
-  .oday-cta{grid-column:1/-1}
-}
-</style>
-<section class="oday" id="openday" aria-label="Open Day 28 e 29 novembre">
-  <div class="wrap">
-    <div class="oday-card">
-      <div>
-        <span class="label">Open Day · Cerea (VR)</span>
-        <h2 class="oday-title">Sabato 28 e domenica 29 novembre vieni a trovarci</h2>
-        <p class="oday-text">Tutte le botti da vedere dal vivo, Andrea e Giulia con te per configurare il tuo angolo bar, pezzi in pronta consegna a prezzi scontati e vantaggi riservati a chi ordina all'Open Day. E sì, c'è anche l'aperitivo.</p>
-      </div>
-      <ul class="oday-info">
-        <li><strong>Dove:</strong> Via Venezia 5, Cerea (VR)</li>
-        <li><strong>Quando:</strong> sab 28 e dom 29 novembre</li>
-        <li><strong>Orari:</strong> dalle 10:00 alle 19:00</li>
-      </ul>
-      <div class="oday-cta">
-        <a class="btn btn-sm btn-oday" href="https://www.google.com/maps/dir/?api=1&amp;destination=Via%20Venezia%205%2C%2037053%20Cerea%20VR" target="_blank" rel="noopener">Come arrivare →</a>
-        <a class="btn btn-sm btn-oday-line" href="https://wa.me/393515466834?text=Ciao%2C%20vorrei%20info%20sull%27Open%20Day%20del%2028-29%20novembre" target="_blank" rel="noopener">Scrivici su WhatsApp</a>
-      </div>
-    </div>
-  </div>
-</section>
-<script>
-(function(){
-  // Nasconde il blocco Open Day dopo la fine dell'evento (dom 29/11/2026 ore 19:00, ora italiana)
-  if (Date.now() > new Date('2026-11-29T19:00:00+01:00').getTime()) {
-    var s = document.getElementById('openday'); if (s) s.hidden = true;
-  }
-})();
-</script>
-
 <!-- 1b. PROVA SOCIALE — recensioni (screenshot) in alto -->
 <style>
 /* Prova sociale in alto: carosello screenshot recensioni (mobile-first) */
